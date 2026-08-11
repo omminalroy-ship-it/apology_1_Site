@@ -1,0 +1,1876 @@
+eesha
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>I'm Sorry, Eesha Thakur ❤️</title>
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  >
+
+  <style>
+    /* =====================================================
+       RESET
+    ===================================================== */
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --pink: #ff4773;
+      --pink-dark: #e92f5c;
+      --light-pink: #fff1f5;
+      --soft-pink: #ffdce7;
+      --dark: #17151a;
+      --text: #333039;
+      --muted: #77727a;
+      --white: #ffffff;
+      --glass: rgba(255, 255, 255, 0.65);
+      --shadow: 0 20px 60px rgba(45, 20, 30, 0.10);
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+      background: var(--light-pink);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    button,
+    a {
+      font-family: inherit;
+    }
+
+    /* =====================================================
+       BACKGROUND
+    ===================================================== */
+
+    .background {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(5px);
+      opacity: 0.45;
+      animation: blobFloat 10s ease-in-out infinite alternate;
+    }
+
+    .blob.one {
+      width: 300px;
+      height: 300px;
+      background: #ffc1d3;
+      top: -100px;
+      left: -100px;
+    }
+
+    .blob.two {
+      width: 400px;
+      height: 400px;
+      background: #ffd9e5;
+      right: -150px;
+      bottom: -150px;
+      animation-delay: 2s;
+    }
+
+    .blob.three {
+      width: 180px;
+      height: 180px;
+      background: #ffe8ef;
+      top: 45%;
+      left: 45%;
+      animation-delay: 4s;
+    }
+
+    @keyframes blobFloat {
+      from {
+        transform: translate(0, 0) scale(1);
+      }
+
+      to {
+        transform: translate(40px, -30px) scale(1.15);
+      }
+    }
+
+    /* Floating hearts */
+
+    .floating-hearts {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 20;
+    }
+
+    .floating-heart {
+      position: absolute;
+      bottom: -50px;
+      color: var(--pink);
+      opacity: 0;
+      animation: floatHeart linear forwards;
+    }
+
+    @keyframes floatHeart {
+      0% {
+        transform: translateY(0) rotate(0deg) scale(0.8);
+        opacity: 0;
+      }
+
+      15% {
+        opacity: 0.35;
+      }
+
+      100% {
+        transform: translateY(-115vh) rotate(360deg) scale(1.3);
+        opacity: 0;
+      }
+    }
+
+    /* =====================================================
+       NAVIGATION
+    ===================================================== */
+
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 100;
+      padding: 18px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      background: rgba(255, 245, 248, 0.75);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+
+      border-bottom: 1px solid rgba(255, 71, 115, 0.08);
+    }
+
+    .logo {
+      font-weight: 800;
+      color: var(--pink);
+      font-size: 20px;
+      text-decoration: none;
+    }
+
+    .logo i {
+      margin-right: 7px;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 14px;
+      padding: 10px 18px;
+      border-radius: 50px;
+      transition: 0.3s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--pink);
+      background: rgba(255, 71, 115, 0.08);
+      transform: scale(1.05);
+    }
+
+    /* =====================================================
+       COMMON
+    ===================================================== */
+
+    section {
+      position: relative;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: auto;
+    }
+
+    .section {
+      padding: 110px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 55px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 15px;
+      border-radius: 50px;
+      background: rgba(255, 71, 115, 0.09);
+      color: var(--pink);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(34px, 5vw, 55px);
+      line-height: 1.1;
+      color: var(--dark);
+      margin-bottom: 15px;
+    }
+
+    .section-heading p {
+      max-width: 650px;
+      margin: auto;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    /* =====================================================
+       HERO
+    ===================================================== */
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 130px 20px 80px;
+    }
+
+    .hero-content {
+      width: min(850px, 100%);
+    }
+
+    .hero-icon {
+      width: 105px;
+      height: 105px;
+      margin: 0 auto 30px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--white);
+      color: var(--pink);
+      font-size: 45px;
+      box-shadow: var(--shadow);
+      animation: heartbeat 1.8s ease-in-out infinite;
+    }
+
+    @keyframes heartbeat {
+      0%, 100% {
+        transform: scale(1);
+      }
+
+      15% {
+        transform: scale(1.08);
+      }
+
+      30% {
+        transform: scale(1);
+      }
+
+      45% {
+        transform: scale(1.08);
+      }
+
+      60% {
+        transform: scale(1);
+      }
+    }
+
+    .hero h1 {
+      font-size: clamp(52px, 9vw, 105px);
+      line-height: 0.95;
+      letter-spacing: -4px;
+      color: var(--dark);
+      margin-bottom: 25px;
+      font-weight: 900;
+    }
+
+    .hero h1 span {
+      color: var(--pink);
+    }
+
+    .hero-subtitle {
+      max-width: 680px;
+      margin: auto;
+      font-size: clamp(17px, 2vw, 21px);
+      line-height: 1.8;
+      color: var(--muted);
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 35px;
+    }
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 9px;
+      padding: 15px 25px;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 700;
+      transition: 0.3s ease;
+    }
+
+    .btn-primary {
+      background: var(--pink);
+      color: white;
+      box-shadow: 0 12px 30px rgba(255, 71, 115, 0.28);
+    }
+
+    .btn-primary:hover {
+      background: var(--pink-dark);
+      transform: translateY(-4px) scale(1.04);
+      box-shadow: 0 18px 40px rgba(255, 71, 115, 0.35);
+    }
+
+    .btn-secondary {
+      background: white;
+      color: var(--text);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-4px) scale(1.04);
+      color: var(--pink);
+    }
+
+    .scroll-indicator {
+      margin-top: 60px;
+      color: #aaa;
+      font-size: 13px;
+      animation: bounceDown 2s infinite;
+    }
+
+    @keyframes bounceDown {
+      0%, 100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(8px);
+      }
+    }
+
+    /* =====================================================
+       COUNTER
+    ===================================================== */
+
+    .counter-section {
+      background: rgba(255,255,255,0.55);
+      border-top: 1px solid rgba(255,71,115,0.08);
+      border-bottom: 1px solid rgba(255,71,115,0.08);
+    }
+
+    .counter-card {
+      background: var(--white);
+      border-radius: 35px;
+      padding: 55px 35px;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .counter-card h3 {
+      font-size: clamp(22px, 3vw, 30px);
+      margin-bottom: 10px;
+    }
+
+    .counter-date {
+      color: var(--muted);
+      margin-bottom: 35px;
+      font-size: 15px;
+    }
+
+    .counter-date strong {
+      color: var(--pink);
+    }
+
+    .counter-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+      max-width: 760px;
+      margin: auto;
+    }
+
+    .counter-item {
+      padding: 25px 15px;
+      background: var(--light-pink);
+      border-radius: 22px;
+      transition: 0.3s ease;
+    }
+
+    .counter-item:hover {
+      transform: translateY(-7px) scale(1.03);
+    }
+
+    .counter-number {
+      display: block;
+      font-size: clamp(28px, 5vw, 46px);
+      font-weight: 900;
+      color: var(--pink);
+    }
+
+    .counter-label {
+      color: #888;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    /* =====================================================
+       FUNNY CARDS
+    ===================================================== */
+
+    .funny-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .funny-card {
+      background: white;
+      border-radius: 28px;
+      padding: 38px 28px;
+      box-shadow: var(--shadow);
+      transition: 0.35s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .funny-card::before {
+      content: "";
+      position: absolute;
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background: var(--soft-pink);
+      top: -45px;
+      right: -45px;
+      transition: 0.4s ease;
+    }
+
+    .funny-card:hover {
+      transform: translateY(-12px) scale(1.02);
+      box-shadow: 0 25px 60px rgba(45,20,30,0.15);
+    }
+
+    .funny-card:hover::before {
+      transform: scale(2.2);
+    }
+
+    .card-icon {
+      position: relative;
+      z-index: 1;
+      width: 60px;
+      height: 60px;
+      display: grid;
+      place-items: center;
+      border-radius: 18px;
+      background: var(--light-pink);
+      color: var(--pink);
+      font-size: 25px;
+      margin-bottom: 22px;
+      transition: 0.3s ease;
+    }
+
+    .funny-card:hover .card-icon {
+      transform: rotate(-8deg) scale(1.1);
+    }
+
+    .funny-card h3 {
+      position: relative;
+      z-index: 1;
+      margin-bottom: 12px;
+      font-size: 22px;
+    }
+
+    .funny-card p {
+      position: relative;
+      z-index: 1;
+      color: var(--muted);
+      line-height: 1.75;
+      font-size: 15px;
+    }
+
+    /* =====================================================
+       APOLOGY
+    ===================================================== */
+
+    .apology-section {
+      background: var(--dark);
+      color: white;
+      overflow: hidden;
+    }
+
+    .apology-section .section-heading h2 {
+      color: white;
+    }
+
+    .apology-section .section-heading p {
+      color: #aaa;
+    }
+
+    .apology-box {
+      width: min(850px, 100%);
+      margin: auto;
+      padding: clamp(30px, 6vw, 65px);
+      border-radius: 35px;
+      background: linear-gradient(
+        145deg,
+        rgba(255,255,255,0.08),
+        rgba(255,255,255,0.03)
+      );
+      border: 1px solid rgba(255,255,255,0.1);
+      box-shadow: 0 30px 80px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+
+    .apology-box i {
+      color: var(--pink);
+      font-size: 35px;
+      margin-bottom: 25px;
+    }
+
+    .apology-box p {
+      color: #ddd;
+      font-size: clamp(16px, 2vw, 19px);
+      line-height: 2;
+    }
+
+    .apology-box strong {
+      color: #ff7092;
+    }
+
+    /* =====================================================
+       LOVE METER
+    ===================================================== */
+
+    .meter-card {
+      max-width: 750px;
+      margin: auto;
+      background: white;
+      padding: 40px 30px;
+      border-radius: 30px;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .meter-title {
+      font-size: 24px;
+      margin-bottom: 25px;
+    }
+
+    .meter {
+      height: 18px;
+      width: 100%;
+      background: #eee;
+      border-radius: 50px;
+      overflow: hidden;
+    }
+
+    .meter-fill {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(
+        90deg,
+        #ff8fab,
+        #ff4773,
+        #e92f5c
+      );
+      border-radius: inherit;
+      transition: width 2s cubic-bezier(.2,.8,.2,1);
+    }
+
+    .meter-value {
+      margin-top: 18px;
+      font-size: 28px;
+      font-weight: 900;
+      color: var(--pink);
+    }
+
+    /* =====================================================
+       FORGIVENESS
+    ===================================================== */
+
+    .forgive-section {
+      min-height: 700px;
+      display: flex;
+      align-items: center;
+      text-align: center;
+    }
+
+    .forgive-card {
+      width: min(850px, 100%);
+      margin: auto;
+      padding: 60px 30px;
+      border-radius: 40px;
+      background: white;
+      box-shadow: var(--shadow);
+    }
+
+    .question-icon {
+      width: 75px;
+      height: 75px;
+      margin: auto auto 25px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--light-pink);
+      color: var(--pink);
+      font-size: 30px;
+    }
+
+    .forgive-card h2 {
+      font-size: clamp(35px, 6vw, 65px);
+      color: var(--dark);
+      margin-bottom: 15px;
+    }
+
+    .forgive-card > p {
+      color: var(--muted);
+      margin-bottom: 35px;
+    }
+
+    .answer-buttons {
+      min-height: 90px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+      position: relative;
+    }
+
+    .answer-btn {
+      padding: 16px 30px;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      font-weight: 800;
+      font-size: 15px;
+      transition: 0.25s ease;
+    }
+
+    #yesBtn {
+      background: var(--pink);
+      color: white;
+      box-shadow: 0 10px 30px rgba(255,71,115,0.25);
+    }
+
+    #yesBtn:hover {
+      transform: scale(1.1);
+    }
+
+    #noBtn {
+      background: #eeeeee;
+      color: #555;
+    }
+
+    /* Success */
+
+    .success-message {
+      display: none;
+      animation: popIn 0.6s ease;
+    }
+
+    .success-message i {
+      font-size: 65px;
+      color: var(--pink);
+      margin-bottom: 20px;
+    }
+
+    .success-message h3 {
+      font-size: 42px;
+      color: var(--pink);
+      margin-bottom: 15px;
+    }
+
+    .success-message p {
+      color: var(--muted);
+      line-height: 1.8;
+    }
+
+    @keyframes popIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.7);
+      }
+
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* =====================================================
+       FINAL LETTER
+    ===================================================== */
+
+    .letter-section {
+      background: rgba(255,255,255,0.6);
+    }
+
+    .letter {
+      max-width: 800px;
+      margin: auto;
+      padding: clamp(35px, 6vw, 65px);
+      background: white;
+      border-radius: 35px;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .letter-top {
+      color: var(--pink);
+      font-size: 35px;
+      margin-bottom: 20px;
+    }
+
+    .letter h2 {
+      font-size: clamp(35px, 5vw, 50px);
+      margin-bottom: 25px;
+      color: var(--dark);
+    }
+
+    .letter p {
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 2;
+    }
+
+    .signature {
+      margin-top: 35px;
+      font-size: 25px;
+      font-weight: 800;
+      color: var(--pink);
+    }
+
+    /* =====================================================
+       FOOTER
+    ===================================================== */
+
+    footer {
+      padding: 30px 20px;
+      background: var(--dark);
+      color: #888;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    footer span {
+      color: #ff7092;
+    }
+
+    /* =====================================================
+       CONFETTI
+    ===================================================== */
+
+    .confetti {
+      position: fixed;
+      top: -30px;
+      z-index: 9999;
+      pointer-events: none;
+      animation: confettiFall linear forwards;
+    }
+
+    @keyframes confettiFall {
+      to {
+        transform:
+          translateY(110vh)
+          rotate(720deg);
+        opacity: 0;
+      }
+    }
+
+    /* =====================================================
+       REVEAL ANIMATION
+    ===================================================== */
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: 0.8s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* =====================================================
+       RESPONSIVE
+    ===================================================== */
+
+    @media (max-width: 900px) {
+
+      .funny-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .counter-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+
+      nav {
+        padding: 15px 5%;
+      }
+
+      .logo {
+        font-size: 17px;
+      }
+
+      .nav-link {
+        padding: 8px 12px;
+        font-size: 12px;
+      }
+
+      .section {
+        padding: 80px 0;
+      }
+
+      .hero {
+        padding-top: 120px;
+      }
+
+      .hero h1 {
+        letter-spacing: -2px;
+      }
+
+      .hero-icon {
+        width: 85px;
+        height: 85px;
+        font-size: 35px;
+      }
+
+      .funny-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .counter-card {
+        padding: 35px 18px;
+      }
+
+      .counter-grid {
+        gap: 10px;
+      }
+
+      .counter-item {
+        padding: 20px 8px;
+      }
+
+      .counter-number {
+        font-size: 29px;
+      }
+
+      .counter-label {
+        font-size: 9px;
+      }
+
+      .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .hero-buttons .btn {
+        width: 100%;
+      }
+
+      .forgive-card {
+        padding: 45px 20px;
+      }
+
+      .answer-buttons {
+        min-height: 130px;
+      }
+
+      .answer-btn {
+        padding: 14px 22px;
+      }
+
+      .success-message h3 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+
+
+<body>
+
+  <!-- =====================================================
+       BACKGROUND
+  ===================================================== -->
+
+  <div class="background">
+    <div class="blob one"></div>
+    <div class="blob two"></div>
+    <div class="blob three"></div>
+  </div>
+
+  <div class="floating-hearts" id="floatingHearts"></div>
+
+
+  <!-- =====================================================
+       NAVBAR
+  ===================================================== -->
+
+  <nav>
+
+    <a href="#" class="logo">
+      <i class="fa-solid fa-heart"></i>
+      For Eesha
+    </a>
+
+    <a href="#apology" class="nav-link">
+      My Apology
+      <i class="fa-solid fa-arrow-down"></i>
+    </a>
+
+  </nav>
+
+
+  <!-- =====================================================
+       HERO
+  ===================================================== -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <div class="hero-icon">
+        <i class="fa-solid fa-heart-crack"></i>
+      </div>
+
+      <div class="eyebrow">
+        <i class="fa-solid fa-triangle-exclamation"></i>
+        Official Apology Notice
+      </div>
+
+      <h1>
+        I'm Sorry,<br>
+        <span>Eesha.</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        I could have simply said "I'm sorry"...
+        but apparently I decided to build an entire website
+        instead. 😭❤️
+      </p>
+
+      <div class="hero-buttons">
+
+        <a href="#counter" class="btn btn-primary">
+          <i class="fa-solid fa-arrow-down"></i>
+          Hear Me Out
+        </a>
+
+        <a href="#apology" class="btn btn-secondary">
+          <i class="fa-solid fa-envelope-open"></i>
+          Read My Apology
+        </a>
+
+      </div>
+
+      <div class="scroll-indicator">
+        <i class="fa-solid fa-chevron-down"></i>
+        <br>
+        Keep scrolling...
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================================
+       COUNTER
+  ===================================================== -->
+
+  <section class="section counter-section" id="counter">
+
+    <div class="container">
+
+      <div class="section-heading reveal">
+
+        <div class="eyebrow">
+          <i class="fa-regular fa-clock"></i>
+          The Damage Report
+        </div>
+
+        <h2>
+          It's Been Way Too Long. 🥲
+        </h2>
+
+        <p>
+          We last talked on
+          <strong>16 June 2026</strong>.
+          And yes, I know exactly how long it's been.
+        </p>
+
+      </div>
+
+
+      <div class="counter-card reveal">
+
+        <h3>
+          Time since we last talked 💔
+        </h3>
+
+        <div class="counter-date">
+          Counting from
+          <strong>16 June 2026</strong>
+        </div>
+
+
+        <div class="counter-grid">
+
+          <div class="counter-item">
+            <span class="counter-number" id="days">00</span>
+            <span class="counter-label">DAYS</span>
+          </div>
+
+          <div class="counter-item">
+            <span class="counter-number" id="hours">00</span>
+            <span class="counter-label">HOURS</span>
+          </div>
+
+          <div class="counter-item">
+            <span class="counter-number" id="minutes">00</span>
+            <span class="counter-label">MINUTES</span>
+          </div>
+
+          <div class="counter-item">
+            <span class="counter-number" id="seconds">00</span>
+            <span class="counter-label">SECONDS</span>
+          </div>
+
+        </div>
+
+        <p style="margin-top:25px;color:#999;font-size:14px;">
+          <i class="fa-solid fa-face-sad-tear"></i>
+          I've been counting. Don't judge me.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================================
+       FUNNY SECTION
+  ===================================================== -->
+
+  <section class="section">
+
+    <div class="container">
+
+      <div class="section-heading reveal">
+
+        <div class="eyebrow">
+          <i class="fa-solid fa-gavel"></i>
+          The Case Against Om
+        </div>
+
+        <h2>
+          I Have No Defense.
+        </h2>
+
+        <p>
+          After conducting a completely unbiased investigation,
+          I have reached some very unfortunate conclusions.
+        </p>
+
+      </div>
+
+
+      <div class="funny-grid">
+
+        <div class="funny-card reveal">
+
+          <div class="card-icon">
+            <i class="fa-solid fa-face-dizzy"></i>
+          </div>
+
+          <h3>
+            Exhibit A
+          </h3>
+
+          <p>
+            I messed up. No "but", no excuses,
+            no complicated explanation.
+            I know I hurt your feelings.
+          </p>
+
+        </div>
+
+
+        <div class="funny-card reveal">
+
+          <div class="card-icon">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+
+          <h3>
+            Exhibit B
+          </h3>
+
+          <p>
+            My brain has replayed everything so many times
+            that it deserves an Oscar for Best Overthinking.
+          </p>
+
+        </div>
+
+
+        <div class="funny-card reveal">
+
+          <div class="card-icon">
+            <i class="fa-solid fa-person-circle-exclamation"></i>
+          </div>
+
+          <h3>
+            Exhibit C
+          </h3>
+
+          <p>
+            My ego has officially been removed from the premises.
+            It is not allowed anywhere near this apology.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================================
+       APOLOGY
+  ===================================================== -->
+
+  <section class="section apology-section" id="apology">
+
+    <div class="container">
+
+      <div class="section-heading reveal">
+
+        <div class="eyebrow">
+          <i class="fa-solid fa-heart"></i>
+          No More Jokes
+        </div>
+
+        <h2>
+          This Part Is Real.
+        </h2>
+
+        <p>
+          Jokes aside, there is something I genuinely want you to know.
+        </p>
+
+      </div>
+
+
+      <div class="apology-box reveal">
+
+        <i class="fa-solid fa-quote-left"></i>
+
+        <p>
+
+          Eesha, I know I hurt your feelings,
+          and I am genuinely sorry.
+
+          <br><br>
+
+          I don't want to make excuses or try to make
+          what happened sound smaller than it was.
+          I understand that I hurt you, and I truly regret it.
+
+          <br><br>
+
+          I know this website can't magically fix everything.
+          But I wanted to make something that could at least
+          make you smile for a moment while also telling you
+          how sorry I actually am.
+
+          <br><br>
+
+          I miss talking to you.
+          I miss the little conversations, the jokes,
+          and simply having you around.
+
+          <br><br>
+
+          <strong>
+            I'm sorry for hurting you, Eesha.
+            I really hope you can forgive me someday. ❤️
+          </strong>
+
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================================
+       LOVE METER
+  ===================================================== -->
+
+  <section class="section">
+
+    <div class="container">
+
+      <div class="section-heading reveal">
+
+        <div class="eyebrow">
+          <i class="fa-solid fa-chart-simple"></i>
+          Extremely Scientific Research
+        </div>
+
+        <h2>
+          My Current Situation
+        </h2>
+
+        <p>
+          The results of a highly questionable scientific study.
+        </p>
+
+      </div>
+
+
+      <div class="meter-card reveal">
+
+        <div class="meter-title">
+          How badly does Om want Eesha to talk to him? 🥺
+        </div>
+
+        <div class="meter">
+
+          <div class="meter-fill" id="meterFill"></div>
+
+        </div>
+
+        <div class="meter-value">
+          <span id="meterValue">0</span>%
+        </div>
+
+        <p style="color:#999;margin-top:10px;">
+          Scientific accuracy: absolutely questionable.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================================
+       FORGIVENESS
+  ===================================================== -->
+
+  <section class="section forgive-section">
+
+    <div class="container">
+
+      <div class="forgive-card reveal">
+
+        <div class="question-icon">
+          <i class="fa-solid fa-heart-circle-question"></i>
+        </div>
+
+        <h2>
+          Can We Start Again? 🥺
+        </h2>
+
+        <p>
+          You don't have to forget what happened.
+          I just hope there is still a little space for me
+          to make things right.
+        </p>
+
+
+        <div class="answer-buttons">
+
+          <button class="answer-btn" id="yesBtn">
+            <i class="fa-solid fa-heart"></i>
+            Maybe ❤️
+          </button>
+
+          <button class="answer-btn" id="noBtn">
+            Not Yet 😤
+          </button>
+
+        </div>
+
+
+        <div class="success-message" id="successMessage">
+
+          <i class="fa-solid fa-heart"></i>
+
+          <h3>
+            I'll Take That As A Maybe! 🥹
+          </h3>
+
+          <p>
+            I promise I won't take your forgiveness for granted.
+            <br>
+            Whenever you're ready, I'd really like to talk. ❤️
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================================
+       FINAL LETTER
+  ===================================================== -->
+
+  <section class="section letter-section">
+
+    <div class="container">
+
+      <div class="letter reveal">
+
+        <div class="letter-top">
+          <i class="fa-solid fa-envelope-open-text"></i>
+        </div>
+
+        <h2>
+          One Last Thing, Eesha...
+        </h2>
+
+        <p>
+
+          I'm not expecting a website to fix everything.
+
+          <br><br>
+
+          I just wanted to say that I understand
+          that I hurt you, and I genuinely regret it.
+
+          <br><br>
+
+          If you're still angry, I understand.
+          If you need time, I'll respect that.
+
+          <br><br>
+
+          I don't want to pressure you.
+          I just want you to know that the door is open
+          if you ever feel ready to talk.
+
+          <br><br>
+
+          <strong>
+            I'm really sorry, Eesha.
+          </strong>
+
+          <br><br>
+
+          And if this website managed to make you smile
+          even for five seconds...
+
+          <br>
+
+          I'll consider that a tiny win. ❤️
+
+        </p>
+
+        <div class="signature">
+          — Om ❤️
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================================
+       FOOTER
+  ===================================================== -->
+
+  <footer>
+
+    Made with
+    <span>
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    by Om
+
+    <br><br>
+
+    <small>
+      No egos were harmed during the making of this website.
+      Mine definitely was. 😂
+    </small>
+
+  </footer>
+
+
+  <!-- =====================================================
+       JAVASCRIPT
+  ===================================================== -->
+
+  <script>
+
+    /* =====================================================
+       LAST CONVERSATION DATE
+       16 JUNE 2026
+    ===================================================== */
+
+    const lastTalkedDate =
+      new Date("2026-06-16T00:00:00");
+
+
+    /* =====================================================
+       LIVE COUNTER
+    ===================================================== */
+
+    function updateCounter() {
+
+      const now = new Date();
+
+      let difference =
+        now.getTime() - lastTalkedDate.getTime();
+
+      if (difference < 0) {
+        difference = 0;
+      }
+
+      const days =
+        Math.floor(
+          difference / (1000 * 60 * 60 * 24)
+        );
+
+      const hours =
+        Math.floor(
+          (difference / (1000 * 60 * 60)) % 24
+        );
+
+      const minutes =
+        Math.floor(
+          (difference / (1000 * 60)) % 60
+        );
+
+      const seconds =
+        Math.floor(
+          (difference / 1000) % 60
+        );
+
+
+      document.getElementById("days").textContent =
+        String(days).padStart(2, "0");
+
+      document.getElementById("hours").textContent =
+        String(hours).padStart(2, "0");
+
+      document.getElementById("minutes").textContent =
+        String(minutes).padStart(2, "0");
+
+      document.getElementById("seconds").textContent =
+        String(seconds).padStart(2, "0");
+    }
+
+
+    updateCounter();
+
+    setInterval(updateCounter, 1000);
+
+
+    /* =====================================================
+       FLOATING HEARTS
+    ===================================================== */
+
+    const heartContainer =
+      document.getElementById("floatingHearts");
+
+    function createFloatingHeart() {
+
+      const heart =
+        document.createElement("i");
+
+      heart.className =
+        "fa-solid fa-heart floating-heart";
+
+      const size =
+        Math.random() * 18 + 10;
+
+      heart.style.fontSize =
+        size + "px";
+
+      heart.style.left =
+        Math.random() * 100 + "%";
+
+      heart.style.animationDuration =
+        Math.random() * 5 + 5 + "s";
+
+      heart.style.animationDelay =
+        Math.random() * 2 + "s";
+
+      heartContainer.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 12000);
+    }
+
+    setInterval(
+      createFloatingHeart,
+      650
+    );
+
+
+    /* =====================================================
+       REVEAL ON SCROLL
+    ===================================================== */
+
+    const revealElements =
+      document.querySelectorAll(".reveal");
+
+    const revealObserver =
+      new IntersectionObserver(
+        (entries) => {
+
+          entries.forEach((entry) => {
+
+            if (entry.isIntersecting) {
+
+              entry.target.classList.add("active");
+
+              revealObserver.unobserve(
+                entry.target
+              );
+
+            }
+
+          });
+
+        },
+        {
+          threshold: 0.12
+        }
+      );
+
+
+    revealElements.forEach(
+      (element) => {
+        revealObserver.observe(element);
+      }
+    );
+
+
+    /* =====================================================
+       LOVE METER
+    ===================================================== */
+
+    const meterFill =
+      document.getElementById("meterFill");
+
+    const meterValue =
+      document.getElementById("meterValue");
+
+
+    const meterObserver =
+      new IntersectionObserver(
+        (entries) => {
+
+          if (entries[0].isIntersecting) {
+
+            let value = 0;
+
+            const interval =
+              setInterval(() => {
+
+                value++;
+
+                meterFill.style.width =
+                  value + "%";
+
+                meterValue.textContent =
+                  value;
+
+                if (value >= 100) {
+                  clearInterval(interval);
+                }
+
+              }, 18);
+
+            meterObserver.disconnect();
+          }
+
+        },
+        {
+          threshold: 0.4
+        }
+      );
+
+
+    meterObserver.observe(meterFill);
+
+
+    /* =====================================================
+       NO BUTTON
+       PLAYFUL BUT NOT AGGRESSIVE
+    ===================================================== */
+
+    const noBtn =
+      document.getElementById("noBtn");
+
+    const answerArea =
+      document.querySelector(".answer-buttons");
+
+
+    function moveNoButton() {
+
+      const areaRect =
+        answerArea.getBoundingClientRect();
+
+      const buttonRect =
+        noBtn.getBoundingClientRect();
+
+      const maxX =
+        Math.max(
+          70,
+          (areaRect.width - buttonRect.width) / 2
+        );
+
+      const randomX =
+        Math.random() * maxX * 2 - maxX;
+
+      const randomY =
+        Math.random() * 80 - 40;
+
+      noBtn.style.transform =
+        `translate(${randomX}px, ${randomY}px)`;
+
+      const messages = [
+        "Are you sure? 🥺",
+        "Think again 😭",
+        "Please? 🥲",
+        "Just one chance? ❤️",
+        "I'll behave! 😭",
+        "Wait wait! 😂"
+      ];
+
+      noBtn.textContent =
+        messages[
+          Math.floor(
+            Math.random() * messages.length
+          )
+        ];
+    }
+
+
+    noBtn.addEventListener(
+      "mouseenter",
+      moveNoButton
+    );
+
+
+    noBtn.addEventListener(
+      "touchstart",
+      (event) => {
+
+        event.preventDefault();
+
+        moveNoButton();
+
+      }
+    );
+
+
+    /* =====================================================
+       YES / MAYBE BUTTON
+    ===================================================== */
+
+    const yesBtn =
+      document.getElementById("yesBtn");
+
+    const successMessage =
+      document.getElementById("successMessage");
+
+
+    yesBtn.addEventListener(
+      "click",
+      () => {
+
+        yesBtn.style.display =
+          "none";
+
+        noBtn.style.display =
+          "none";
+
+        successMessage.style.display =
+          "block";
+
+        createConfetti();
+
+        for (let i = 0; i < 30; i++) {
+
+          setTimeout(
+            createFloatingHeart,
+            i * 80
+          );
+
+        }
+
+      }
+    );
+
+
+    /* =====================================================
+       CONFETTI
+    ===================================================== */
+
+    function createConfetti() {
+
+      const icons = [
+        "❤️",
+        "💕",
+        "💖",
+        "✨",
+        "🌸",
+        "🎉",
+        "🥳"
+      ];
+
+
+      for (
+        let i = 0;
+        i < 100;
+        i++
+      ) {
+
+        const piece =
+          document.createElement("div");
+
+        piece.className =
+          "confetti";
+
+        piece.textContent =
+          icons[
+            Math.floor(
+              Math.random() *
+              icons.length
+            )
+          ];
+
+        piece.style.left =
+          Math.random() * 100 + "vw";
+
+        piece.style.fontSize =
+          Math.random() * 14 + 10 + "px";
+
+        piece.style.animationDuration =
+          Math.random() * 2 + 2 + "s";
+
+        piece.style.animationDelay =
+          Math.random() * 0.8 + "s";
+
+        document.body.appendChild(piece);
+
+
+        setTimeout(
+          () => piece.remove(),
+          5000
+        );
+      }
+    }
+
+
+    /* =====================================================
+       PARALLAX-LIKE HERO EFFECT
+    ===================================================== */
+
+    const heroIcon =
+      document.querySelector(".hero-icon");
+
+
+    window.addEventListener(
+      "mousemove",
+      (event) => {
+
+        if (window.innerWidth < 700) {
+          return;
+        }
+
+        const x =
+          (window.innerWidth / 2 -
+            event.clientX) / 45;
+
+        const y =
+          (window.innerHeight / 2 -
+            event.clientY) / 45;
+
+        heroIcon.style.transform =
+          `translate(${x}px, ${y}px)`;
+      }
+    );
+
+
+    /* =====================================================
+       ESCAPE RESET FOR NO BUTTON
+    ===================================================== */
+
+    window.addEventListener(
+      "resize",
+      () => {
+
+        if (window.innerWidth < 600) {
+
+          noBtn.style.transform =
+            "translate(0, 0)";
+
+        }
+
+      }
+    );
+
+  </script>
+
+</body>
+</html>
+```
